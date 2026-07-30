@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/debdeep2244/LeetcodeV1/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/debdeep2244/LeetcodeV1/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/debdeep2244/LeetcodeV1/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/debdeep2244/LeetcodeV1/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/debdeep2244/LeetcodeV1/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/debdeep2244/LeetcodeV1/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/debdeep2244/LeetcodeV1/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/debdeep2244/LeetcodeV1/tree/master/0283-move-zeroes) |
@@ -53,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/debdeep2244/LeetcodeV1/tree/master/0191-number-of-1-bits) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/debdeep2244/LeetcodeV1/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
