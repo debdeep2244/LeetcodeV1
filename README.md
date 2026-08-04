@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/debdeep2244/LeetcodeV1/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/debdeep2244/LeetcodeV1/tree/master/0560-subarray-sum-equals-k) |
 | [0877-stone-game](https://github.com/debdeep2244/LeetcodeV1/tree/master/0877-stone-game) |
+| [3731-find-missing-elements](https://github.com/debdeep2244/LeetcodeV1/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/debdeep2244/LeetcodeV1/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/debdeep2244/LeetcodeV1/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/debdeep2244/LeetcodeV1/tree/master/0560-subarray-sum-equals-k) |
+| [3731-find-missing-elements](https://github.com/debdeep2244/LeetcodeV1/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
 | ------- |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/debdeep2244/LeetcodeV1/tree/master/0015-3sum) |
 | [0268-missing-number](https://github.com/debdeep2244/LeetcodeV1/tree/master/0268-missing-number) |
+| [3731-find-missing-elements](https://github.com/debdeep2244/LeetcodeV1/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
