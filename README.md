@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/debdeep2244/LeetcodeV1/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/debdeep2244/LeetcodeV1/tree/master/0560-subarray-sum-equals-k) |
 | [0877-stone-game](https://github.com/debdeep2244/LeetcodeV1/tree/master/0877-stone-game) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/debdeep2244/LeetcodeV1/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3731-find-missing-elements](https://github.com/debdeep2244/LeetcodeV1/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/debdeep2244/LeetcodeV1/tree/master/0058-length-of-last-word) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/debdeep2244/LeetcodeV1/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Enumeration
 |  |
 | ------- |
