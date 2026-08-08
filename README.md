@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/debdeep2244/LeetcodeV1/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/debdeep2244/LeetcodeV1/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/debdeep2244/LeetcodeV1/tree/master/0560-subarray-sum-equals-k) |
 | [3731-find-missing-elements](https://github.com/debdeep2244/LeetcodeV1/tree/master/3731-find-missing-elements) |
 ## Math
@@ -87,9 +88,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/debdeep2244/LeetcodeV1/tree/master/0058-length-of-last-word) |
+| [0387-first-unique-character-in-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0387-first-unique-character-in-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/debdeep2244/LeetcodeV1/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Enumeration
 |  |
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/debdeep2244/LeetcodeV1/tree/master/3345-smallest-divisible-digit-product-i) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
