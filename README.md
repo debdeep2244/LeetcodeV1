@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/debdeep2244/LeetcodeV1/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/debdeep2244/LeetcodeV1/tree/master/0268-missing-number) |
 | [0877-stone-game](https://github.com/debdeep2244/LeetcodeV1/tree/master/0877-stone-game) |
+| [2769-find-the-maximum-achievable-number](https://github.com/debdeep2244/LeetcodeV1/tree/master/2769-find-the-maximum-achievable-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/debdeep2244/LeetcodeV1/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Binary Search
 |  |
