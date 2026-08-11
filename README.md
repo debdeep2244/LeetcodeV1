@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/debdeep2244/LeetcodeV1/tree/master/0560-subarray-sum-equals-k) |
 | [0877-stone-game](https://github.com/debdeep2244/LeetcodeV1/tree/master/0877-stone-game) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/debdeep2244/LeetcodeV1/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/debdeep2244/LeetcodeV1/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/debdeep2244/LeetcodeV1/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/debdeep2244/LeetcodeV1/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/debdeep2244/LeetcodeV1/tree/master/0560-subarray-sum-equals-k) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/debdeep2244/LeetcodeV1/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/debdeep2244/LeetcodeV1/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/debdeep2244/LeetcodeV1/tree/master/0015-3sum) |
 | [0268-missing-number](https://github.com/debdeep2244/LeetcodeV1/tree/master/0268-missing-number) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/debdeep2244/LeetcodeV1/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/debdeep2244/LeetcodeV1/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
 |  |
