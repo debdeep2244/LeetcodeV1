@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/debdeep2244/LeetcodeV1/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/debdeep2244/LeetcodeV1/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/debdeep2244/LeetcodeV1/tree/master/0283-move-zeroes) |
+| [0345-reverse-vowels-of-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0345-reverse-vowels-of-a-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/debdeep2244/LeetcodeV1/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/debdeep2244/LeetcodeV1/tree/master/0125-valid-palindrome) |
+| [0345-reverse-vowels-of-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0387-first-unique-character-in-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/debdeep2244/LeetcodeV1/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/debdeep2244/LeetcodeV1/tree/master/3090-maximum-length-substring-with-two-occurrences) |
