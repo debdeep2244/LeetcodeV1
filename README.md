@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/debdeep2244/LeetcodeV1/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/debdeep2244/LeetcodeV1/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/debdeep2244/LeetcodeV1/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/debdeep2244/LeetcodeV1/tree/master/0035-search-insert-position) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/debdeep2244/LeetcodeV1/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/debdeep2244/LeetcodeV1/tree/master/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/debdeep2244/LeetcodeV1/tree/master/0162-find-peak-element) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/debdeep2244/LeetcodeV1/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/debdeep2244/LeetcodeV1/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/debdeep2244/LeetcodeV1/tree/master/0268-missing-number) |
 ## Bit Manipulation
