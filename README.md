@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/0387-first-unique-character-in-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/debdeep2244/LeetcodeV1/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2390-removing-stars-from-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/2390-removing-stars-from-a-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/debdeep2244/LeetcodeV1/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Enumeration
 |  |
@@ -154,8 +155,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/debdeep2244/LeetcodeV1/tree/master/0225-implement-stack-using-queues) |
+| [2390-removing-stars-from-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/2390-removing-stars-from-a-string) |
 ## Design
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/debdeep2244/LeetcodeV1/tree/master/0225-implement-stack-using-queues) |
+## Simulation
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/debdeep2244/LeetcodeV1/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
